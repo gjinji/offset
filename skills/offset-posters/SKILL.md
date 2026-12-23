@@ -47,6 +47,9 @@ Start from the person, not the event. What do they already feel, remember or lie
 | **the name** | the fact is already the joke | "ferrari the ferrari." |
 | **the number** | one figure fills the sheet | "918. that's how many they made." |
 | **the dare** | asks something they cannot answer | "pick one. you can't, can you?" |
+| **the place says it** | a sign, board, wall or nameplate that is already there delivers the line | a paris station whose nameplate reads "tant pis", oh well, for someone who has just missed the train |
+| **the other meaning** | a mark everyone knows, used for what it means here | a red circle round someone who stopped walking to use his phone. in japan a red circle means correct |
+| **the true story** | something that really happened there, told straight | "you are not a moose", in a metro where a moose once got onto the track |
 
 These are ways in, not a menu. Find a new one whenever the subject offers it.
 
@@ -67,6 +70,12 @@ Skip slogans, puns on the event name, and "experience", "discover", "unleash".
 - **Resolution:** twice the size it will be used at, where possible.
 - **Era lives in the light.** Late 2000s car ad: black studio, one strip light, wet floor. 2003 snapshot: flash, faded colour, dust. Name the year, then copy how photographs looked in it.
 - **Selective colour, used rarely.** Quieten the world and leave one thing alive.
+- **Go to the exact place.** Archive categories for the real station, street or building beat searching for a mood. Look at a hundred thumbnails before fetching ten.
+- **Say no to a photo that only needs a caption.** If the words would have to float on top, look for one with a surface that can carry them.
+- **Clean it from itself.** Adverts, logos and stray boards go. Rebuild what was behind them with the same wall, moved over by whole tiles, bricks or branches so the pattern still lines up.
+- **People.** Soften strangers' faces until nobody could pick them out, without a censored look. If someone recognisable is the subject, say that a real campaign would need their permission.
+- **Need more width?** Slide the photo along its own vanishing point, or extend a wall by its own repeat. Never stretch it.
+- **A colour rule is a rule.** Asked for pure black and white, check that red, green and blue are equal. Asked for no colour, do not sneak in a tint.
 
 ### Making it seamless
 
@@ -139,6 +148,55 @@ Sharp type on a soft photo looks stuck on. Match the picture:
 
 Fuzzy never means unreadable. If it cannot be read on a phone at arm's length, bring it back.
 
+## Write on the place itself
+
+The posters people stop for longest are the ones where the station, street or room is doing the talking. If anyone says the words look printed on, stuck on or floating, start here.
+
+Pick the highest of these that the photo allows:
+
+1. **Borrow a sign that is already there.** Nameplates, departure boards, tiles, painted walls, stickers on the floor.
+2. **Make something the place would really have.** A mosaic in a subway, a scoreboard over a door, a mural on a cave wall.
+3. **Let an object be a letter, or let light write it.**
+4. **Clean type over the photo.** Fine when the poster is meant to be flat. It is the last choice here, not the first.
+
+Then make it true:
+
+- **Take the old words off first,** and keep the sign's own light and dirt. `wipe_sign()` below does the simple ones.
+- **Follow the surface.** Map the four corners. On a long wall, letters shrink at the same rate as the wall. On a vault they bend. Keep their natural widths, and stretch the spacing before the letters.
+- **One sign, one hand.** Every letter on it shares a weight, a lean and a baseline. Rewriting half a sign always shows, so redraw all of it.
+- **Match its typeface,** not your taste. Audition five against the real sign.
+- **Let the surface win.** `on_surface()` below does paint. The rest is knowing what each material does:
+
+| surface | what sells it |
+|---|---|
+| painted wall, rock, concrete | bumps and cracks run through the paint, pits stay bare, edges wobble a little |
+| tiles | letters break at the grout, each tile catches light on its own |
+| mosaic | small pieces follow the strokes, the background sits on a grid, no two the same colour |
+| enamel or steel plate | a thin bright top edge, a dark bottom edge, a soft shadow because it stands off the wall |
+| lit sign or led board | dots on a real grid, unlit dots still visible, glow on the frame, colour spilling onto the floor and the people below |
+| floor | keep it short and nearly square to the reader. if it leans back too far, nobody can read it |
+
+- **Whatever is in front stays in front:** heads, poles, cables, snow.
+- **One loud sign, one or two quiet ones.** The small rewrites are the reward for looking twice: a map headed "plan b", a lift sign that says "no rush".
+
+## Other languages
+
+- Write the line in the language, do not translate it into one. Look for the phrase people there already say.
+- Put a tiny translation in the small print, so everyone gets the joke.
+- Check every accent and character is really in the font. `face()` below embeds the right slices and tells you what is missing.
+- Use the script's own habits: vertical lines and full-width stops in japanese, traditional characters in hong kong, a space before the colon in french.
+- Check what colours, marks and gestures mean there before leaning on one.
+- Say plainly that a native speaker should read it before it is printed.
+
+## Safety, public information and campaigns
+
+- **One behaviour per poster.** Step back, hold on, leave it. If it needs an "and", it is two posters.
+- **Start from why they do it.** They run because they think it is the last train. "There's another one right behind it" beats "do not run".
+- **Feeling beats instruction.** "Text me when you're home" does more than "stand behind the yellow line". Then say the instruction once, clearly, in plain words.
+- **Get the rule from whoever runs the place,** and say where you could only find general advice.
+- **Funny about the habit, never about the injury.** If the joke comes from a real event, find out how it ended and tell the person before they print it.
+- **Never let a concept pass as an official notice.** No authority logos or mascots, and "concept, not official" in the language of the poster.
+
 ## Hide something
 
 One reward for looking twice: the show on a taxi's roof sign, the opening dates in the red of a rev counter, "home: delayed" on the board. One, and small. Leave it out when the idea is better bare.
@@ -147,6 +205,8 @@ One reward for looking twice: the show on a taxi's roof sign, the opening dates 
 
 - Credit each photographer, say "edited" when it was, and name the library.
 - If nobody commissioned it: "concept, not official". Keep it whenever a real event or brand is named.
+- Read each licence on the file's own page. Share-alike photos pass their licence on to the poster, so tell the person which ones.
+- Every photo and every traced outline gets a credit, including the one you only used for a texture.
 - Never invent prices, times, guests, awards, sponsors or quotes. Keep jokes clearly jokes.
 - One dry line can live here: "thank you for your email. if it's urgent, it isn't."
 - 10 to 13px on a 1200px sheet, and larger in a pixel or mono face. Over dots or grain, give it a solid strip or a calm area, because small type disappears into a screen pattern.
@@ -204,7 +264,10 @@ Places to browse: webdev.teknium.io, a field guide to unusual web libraries, and
 ## Sets and collages
 
 - Spread the set from restrained to loud. Change idea, face, colour and shape every time.
+- Give the set one thing in common, such as a voice, a colour or a subject, and let everything else change. A money campaign can be all night blue. A ski one can be black on white with no edges at all.
+- Before sending, put the whole set on one sheet. The weak ones show at once: two that share a skeleton, or the one where the words sit on top while the others live inside the picture.
 - When something is approved it is locked. Do not improve it on the way past.
+- When someone names the ones they do not like, bin the idea and the photo as well as the layout, and leave the rest alone. Beat the ones they kept.
 - For a wall, use the sheet's own maths. In 1 : 1.414, four small uprights make one big one, and two uprights side by side make one landscape. A big upright, a two by two, and a landscape over two uprights are all the same size, so they swap freely. Super wides run the full width.
 - Make favourites large. Keep bright ones apart, and keep repeated photos away from each other.
 - Work out the count first. If it does not close, change which ones are large rather than cropping.
@@ -215,6 +278,16 @@ Places to browse: webdev.teknium.io, a field guide to unusual web libraries, and
 - Send real posters, not descriptions. For a new direction show several different ideas. For a fix, change that one thing.
 - Sort feedback into keep, change and bin, and work through all of it.
 - "It isn't it" usually means the photo, the angle or the idea. Ask for a picture of what they mean before a third attempt.
+- Learn what a short note means:
+
+| they say | look at |
+|---|---|
+| it looks printed on, it's floating | texture, light, edges and perspective. see write on the place itself |
+| it's crammed | fewer words, then one bigger one |
+| it's not emotional | it is giving an instruction. start again from the person |
+| make it modern | the year the photo was taken, before the typeface |
+| the writing looks off | weights or slants that do not match on one sign, or two lines too far apart |
+| change these three | three new ideas and three new photos, not three fixes |
 - A rough sketch or screenshot sets the composition: copy where things sit, how level it is and how much air there is.
 - Check your own work first. They should be reacting to the idea, not finding your mistakes.
 
@@ -229,6 +302,9 @@ View it whole, then as a thumbnail, then at full size across every edge and join
 5. Does any text touch, clip, or vanish into the picture?
 6. Are the facts right, the credits there, the names spelled properly?
 7. What is the least useful thing on it? Take it off.
+8. Read every rewritten sign at full size, letter by letter, accents included.
+9. Look along every join for hairlines, a repeated crack or lamp, and anything left over from the original.
+10. Open the file you are sending, not the one you think you saved.
 
 ## Build
 
@@ -281,6 +357,43 @@ def true_side(img, front, rear, wheelbase, d_front, d_rear, px_per_mm=.8, size=(
     return cv2.warpPerspective(img, M, size, flags=cv2.INTER_CUBIC)
 ```
 
+### Words on real things
+
+Uses `blur` and `grain` from above, and transparent PNGs from `type_png` below.
+
+```python
+import base64, re, cv2, numpy as np
+from pathlib import Path
+
+def face(pkg, text, weight=400, style="normal", root="node_modules/@fontsource"):
+    """CSS for one font, embedding only the slices that hold these characters. Works for Czech, Japanese, Chinese, anything. Says what is missing."""
+    d = Path(root) / pkg; css = (d / f"{weight}{'-italic' if style == 'italic' else ''}.css").read_text(); need = {ord(c) for c in text if not c.isspace()}; got = set(); out = ""
+    for b in re.findall(r"@font-face\s*\{(.*?)\}", css, re.S):
+        r = re.search(r"unicode-range:\s*([^;]+);", b); r = r[1] if r else "U+0-10FFFF"; f = re.search(r"url\(\./files/([^)]+woff2)\)", b)
+        spans = [(int(a, 16), int(z or a, 16)) for a, z in re.findall(r"U\+([0-9A-F]+)(?:-([0-9A-F]+))?", r.upper())]; hit = {c for c in need if any(a <= c <= z for a, z in spans)}
+        if f and hit - got:
+            got |= hit; out += f"@font-face{{font-family:'{pkg}';font-weight:{weight};font-style:{style};src:url(data:font/woff2;base64,{base64.b64encode((d / 'files' / f[1]).read_bytes()).decode()});unicode-range:{r}}}"
+    if need - got: print("missing in", pkg, "".join(map(chr, need - got)))
+    return out
+
+def wipe_sign(photo, box):
+    """Take the words off a flat sign and keep its own light. box: x0, y0, x1, y1, just inside the sign's edge. For signs that are mostly background."""
+    x0, y0, x1, y1 = box; o = photo.astype(np.float32); r = o[y0:y1, x0:x1]; h, w = r.shape[:2]; g = r.mean(2); y, x = np.mgrid[0:h, 0:w] / np.float32([h, w]).reshape(2, 1, 1)
+    keep = np.abs(g - np.median(g)) < max(8, g.std() * .6); A = np.stack([np.ones_like(x), x, y, x * y, x * x, y * y], -1); c = np.linalg.lstsq(A[keep][::7], r[keep][::7], rcond=None)[0]
+    m = np.zeros((h, w), np.float32); m[3:-3, 3:-3] = 1; m = blur(m, 2)[..., None]; o[y0:y1, x0:x1] = r * (1 - m) + (A @ c + grain(h, w, 1.3)[..., None] * 1.5) * m; return o
+
+def on_surface(photo, png, quad, texture=1.0, wear=.07, solid=.95, soft=1.2):
+    """Flat artwork painted onto something real. quad: its four corners in the photo, clockwise from top left. The surface keeps its light, its bumps and its dirt."""
+    o = photo.astype(np.float32); H, W = o.shape[:2]; t = cv2.imread(png, -1).astype(np.float32); h, w = t.shape[:2]
+    M = cv2.getPerspectiveTransform(np.float32([(0, 0), (w, 0), (w, h), (0, h)]), np.float32(quad)); a = t[..., 3] / 255; warp = lambda z: blur(cv2.warpPerspective(z, M, (W, H), flags=cv2.INTER_AREA), soft)
+    A, C = warp(a), warp(t[..., :3] * a[..., None]) / np.maximum(warp(a), 1e-3)[..., None]; L = cv2.cvtColor(np.clip(o, 0, 255).astype(np.uint8), 6).astype(np.float32); s = W / 100
+    light = blur(L, s); on = A > .5; light = np.clip(light / np.percentile(light[on], 80), .35, 1.25); bumps = L - blur(L, s / 4)
+    A = A * np.clip(solid + (grain(H, W, 3, 4) + grain(H, W, 11, 6)) * wear + np.minimum(bumps, 0) * .012 * texture, .15, 1)      # paint misses the pits
+    return o * (1 - A[..., None]) + np.clip(C * light[..., None] + bumps[..., None] * texture, 0, 255) * A[..., None]
+```
+
+For a wall that curves, or one that runs to a vanishing point, swap the four-corner map for `cv2.remap` with your own coordinates. For anything mosaic, tiled or made of lights, draw the grid first and let the letters choose which pieces to light.
+
 Type page (npm `@fontsource` packages are an easy source of open fonts):
 
 ```python
@@ -293,6 +406,10 @@ def type_png(html, out, w=1200, h=1697, scale=1.75):
 ```
 
 `set_content` cannot read local font files. Embed them as base64, or save the page and open it with `goto("file://...")`. If the exported type is a few pixels off the scene, resize it to match before calling `lay_type`.
+
+### Handing over
+
+Print files at full size with plain names in running order. For a web page, 2000px on the long side for wide sheets and 1000px across for uprights, at quality 86, plus a 440px high thumbnail. Update the count, the credits page and the share image at the same time as the posters.
 
 ### Finding surfaces and artwork
 

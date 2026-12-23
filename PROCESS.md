@@ -1,6 +1,6 @@
 # how a poster gets made
 
-no image generator touches any of them. they're real photos, real typefaces and code.
+no image generator touches any of them. they're real photos, real typefaces and code. this is the short version. the long one, with every number, is the [technical spec](https://gjinji.github.io/offset/spec.html).
 
 1. **get the facts.** names, dates and numbers get checked first, because the joke only works if it's true. there's no daily figure for the money going through canary wharf on its own, so "none of it looks up" just says billions, and the small print gives the uk total with its source.
 
