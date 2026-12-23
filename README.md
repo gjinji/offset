@@ -1,6 +1,7 @@
 <p>
 <a href="https://github.com/user-attachments/assets/28b6bec1-4e6a-434d-93f1-ed5507a31a79"><img align="top" width="100%" src="assets/sheet/0-film.webp" alt="the offset film. someone types: use offset, make me a poster for canary wharf. the prompt turns into a dot, the dot bursts into a poster, and twenty two posters follow. click to watch the full minute with sound."></a>
 <a href="https://github.com/user-attachments/assets/28b6bec1-4e6a-434d-93f1-ed5507a31a79"><img align="top" width="100%" src="assets/sheet/0-watch.svg" alt="watch the full minute, with sound."></a>
+<a href="https://gjinji.github.io/offset/"><img align="top" width="100%" src="assets/sheet/0-site.svg" alt="open the full page. all 52 posters."></a>
 <img align="top" width="100%" src="assets/sheet/0-offset.webp" alt="offset is how i taught claude to make posters, websites and things that are slightly off. by alex gjinji.">
 <img align="top" width="100%" src="assets/sheet/1-skills.svg" alt="three design skills for claude. offset-posters. for posters, flyers, event artwork and collages. offset-web. for personal sites and portfolios, told as a scroll. offset-design. for shops, menus, app screens and event pages. install it in claude code. /plugin marketplace add gjinji/offset /plugin install offset@gjinji or in any other coding agent. npx skills add gjinji/offset or download a zip and upload it to the claude app as a skill.">
 <img align="top" width="100%" src="assets/sheet/1-line.webp" alt="one true line, one strong picture and nothing that doesn&#x27;t help the two of them.">
@@ -23,4 +24,4 @@
 npx skills add gjinji/offset
 ```
 
-[skills](skills) &nbsp; [downloads](downloads) &nbsp; [posters](assets/posters) &nbsp; [process](PROCESS.md) &nbsp; [credits](CREDITS.md) &nbsp; [licence](LICENSE)
+[the full page](https://gjinji.github.io/offset/) &nbsp; [skills](skills) &nbsp; [downloads](downloads) &nbsp; [posters](assets/posters) &nbsp; [process](PROCESS.md) &nbsp; [credits](CREDITS.md) &nbsp; [licence](LICENSE)
