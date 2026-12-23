@@ -1,4 +1,4 @@
-// the film sits in the middle. 52 sheets of paper are thrown around it at different depths. scrolling moves the camera back.
+// the film sits in the middle. 62 sheets of paper are thrown around it at different depths. scrolling moves the camera back.
 {
 const root=document.documentElement,zone=$('.zoom'),stage=$('.stage'),box=$('.film'),cv=$('canvas'),over=$('.over'),tip=$('.tip'),about=$('.about'),v=film(box,over);
 const gl=!still&&cv.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true});
@@ -26,7 +26,7 @@ const K=mixed.map((p,i)=>({p,i,n:P.indexOf(p),tex:0,hi:0,al:0,hov:0,op:0,px:0,py
 K.forEach(k=>load('t/'+k.p.s+'.jpg',t=>k.tex=t));
 let W,H,A,d0,d1,Rw,Rh,dpr,B,len;
 // throw them, then let them shove each other until every joke can be read
-const scatter=()=>{seed=5;const as=clamp(A,.46,2.3);Rw=Math.sqrt(9.3*as);Rh=Rw/as;const hb=.262;
+const scatter=()=>{seed=5;const as=clamp(A,.46,2.3);Rw=Math.sqrt(10.9*as);Rh=Rw/as;const hb=.262;
   K.forEach((k,i)=>{const r=k.p.r;k.h=hb*(r>2?.80:r>1?.98:1.2)*mix(.8,1.24,k.a);k.w=k.h*r;k.rz=(k.b-.5)*.50*(r>2?.62:1);k.rx=(k.c-.5)*.30;k.ry=(k.d-.5)*.42;k.z=mix(-.62,.26,k.e);const an=i*2.39996+.6,q=Math.sqrt((i+4)/(K.length+4));k.x=Math.cos(an)*q*Rw*.5;k.y=Math.sin(an)*q*Rh*.5;const c=Math.cos(k.rz),s=Math.abs(Math.sin(k.rz));k.bw=k.w*c+k.h*s;k.bh=k.h*c+k.w*s});
   for(let n=0;n<900;n++){const f=n<700?.45:.3;for(let i=0;i<K.length;i++){const a=K[i];
       for(let j=i+1;j<K.length;j++){const b=K[j],dx=b.x-a.x,dy=b.y-a.y,ox=(a.bw+b.bw)*.5*.93-Math.abs(dx),oy=(a.bh+b.bh)*.5*.90-Math.abs(dy);if(ox>0&&oy>0){if(ox<oy){const m=ox*f*.5*Math.sign(dx||1);a.x-=m;b.x+=m}else{const m=oy*f*.5*Math.sign(dy||1);a.y-=m;b.y+=m}}}

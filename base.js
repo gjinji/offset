@@ -5,9 +5,9 @@ const by=s=>P.find(p=>p.s===s),esc=t=>t.replace(/&/g,'&amp;').replace(/"/g,'&quo
 const pic=(p,big,lazy=1)=>`<img src="${big?'posters':'t'}/${p.s}.jpg" width="${Math.round(440*p.r)}" height="440" ${lazy?'loading="lazy"':''} alt="poster: ${esc(p.a)}">`;
 const card=(p,big,st='')=>`<a href="posters/${p.s}.jpg" target="_blank" style="${st}">${pic(p,big)}</a>`;
 // one from each set in turn, so colour, night and snow keep taking over from each other
-const mixed=(()=>{const q=['canary','london','alps'].map(g=>P.filter(p=>p.g===g)),o=[];while(o.length<P.length){const a=q.map((l,i)=>[l.length/[22,20,10][i],i]).sort((a,b)=>b[0]-a[0])[0][1];o.push(q[a].shift())}return o})();
+const mixed=(()=>{const q=['canary','london','alps','metro'].map(g=>P.filter(p=>p.g===g)),o=[];while(o.length<P.length){const a=q.map((l,i)=>[l.length/[22,20,10,10][i],i]).sort((a,b)=>b[0]-a[0])[0][1];o.push(q[a].shift())}return o})();
 // the film: silent by itself, sound when asked
-function film(box,controls){box.innerHTML='<video autoplay muted loop playsinline preload="auto" aria-label="the offset film. someone asks for a poster for canary wharf, a black dot works through every step, and twenty two posters appear."><source src="film-small.mp4" type="video/mp4" media="(max-width:700px)"><source src="film.mp4" type="video/mp4"></video>';
+function film(box,controls){box.innerHTML='<video autoplay muted loop playsinline preload="auto" aria-label="the offset film. someone asks for a poster for canary wharf, a black dot works through every step, and sixty two posters appear."><source src="film-small.mp4" type="video/mp4" media="(max-width:700px)"><source src="film.mp4" type="video/mp4"></video>';
   const v=$('video',box);controls.innerHTML='<button type="button">play it with sound.</button><button type="button" class="grey">pause</button>';const [s,p]=controls.children;
   const label=()=>{s.textContent=v.muted?'play it with sound.':'sound off.';p.textContent=v.paused?'play':'pause'};
   const loud=()=>{if(v.muted){v.currentTime=0;v.muted=false;v.play().catch(()=>{v.muted=true;label()})}else v.muted=true;label()};
