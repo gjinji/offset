@@ -1,3 +1,5 @@
+<video src="https://github.com/user-attachments/assets/28b6bec1-4e6a-434d-93f1-ed5507a31a79" controls width="100%"></video>
+
 <p>
 <img align="top" width="100%" src="assets/sheet/0-offset.webp" alt="offset is how i taught claude to make posters, websites and things that are slightly off. by alex gjinji.">
 <img align="top" width="100%" src="assets/sheet/1-skills.svg" alt="three design skills for claude. offset-posters. for posters, flyers, event artwork and collages. offset-web. for personal sites and portfolios, told as a scroll. offset-design. for shops, menus, app screens and event pages. install it in claude code. /plugin marketplace add gjinji/offset /plugin install offset@gjinji or in any other coding agent. npx skills add gjinji/offset or download a zip and upload it to the claude app as a skill.">
