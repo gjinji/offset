@@ -1,0 +1,10 @@
+{
+  "name": "offset",
+  "description": "Design skills for Claude: posters, websites and art direction that don't look templated.",
+  "version": "1.0.0",
+  "author": { "name": "Alex Gjinji", "url": "https://github.com/gjinji" },
+  "homepage": "https://github.com/gjinji/offset",
+  "repository": "https://github.com/gjinji/offset",
+  "license": "MIT",
+  "keywords": ["design", "posters", "websites", "typography", "art-direction"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "gjinji",
+  "description": "Design skills for Claude by Alex Gjinji.",
+  "owner": { "name": "Alex Gjinji", "url": "https://github.com/gjinji" },
+  "plugins": [
+    {
+      "name": "offset",
+      "source": "./",
+      "description": "Design skills for Claude: posters, websites and art direction that don't look templated."
+    }
+  ]
+}
